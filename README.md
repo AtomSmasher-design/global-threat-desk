@@ -1,4 +1,4 @@
-# Global Threat Desk
+# Global Threat Desk: UK emergency preparedness and live warnings
 
 A free, single-file emergency and major-incident desk for the UK. One HTML file of about 1.4 MB. Open it in any browser. The plans and checklists work with or without a signal; the live sections update while you are online.
 
