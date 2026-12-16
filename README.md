@@ -1,0 +1,113 @@
+# Global Threat Desk
+
+A free, single-file emergency and major-incident desk for the UK. One HTML file of about 1.4 MB. Open it in any browser. The plans and checklists work with or without a signal; the live sections update while you are online.
+
+**[Open it in your browser now](https://atomsmasher-design.github.io/global-threat-desk/Global_Threat_Desk_UK_Emergency_PREP_v3.26.5.html)**: works on phones, nothing to install.
+
+**[Download v3.26.5](https://github.com/AtomSmasher-design/global-threat-desk/raw/main/Global_Threat_Desk_UK_Emergency_PREP_v3.26.5.html)** (1.4 MB, SHA-256 below)
+
+**[Android app v3.26.5](https://github.com/AtomSmasher-design/global-threat-desk/raw/main/Global_Threat_Desk_UK_Emergency_PREP_v3.26.5.apk)** (0.6 MB, Android 8 or later, see below)
+
+## What it covers
+
+- **Major incidents:** cyber attacks, attacks on and failures of infrastructure (power, water, transport, undersea cables), big IT outages (Microsoft, AWS, Google, Cloudflare) and major earthquakes and disasters. The front page lists major incidents only; the live wire keeps to the same subjects, with no politics, sport or general news. 55 dated dossiers with evidence grades sit alongside it.
+- **UK warnings in one place:** Met Office weather warnings for every hazard (wind, rain, thunder, snow and ice, fog, heat), UKHSA cold- and heat-health alerts for England, flood warnings for England, Wales and Scotland, GOV.UK emergency alerts, the GB electricity grid, and a 48-hour forecast for your area. It says plainly when nothing is in force.
+- **Blackout plan:** what to do in the first hour, the first day and the first three days, with a printable plan.
+- **Water:** how much to store for your household, plus frozen and burst pipes and the 24-hour emergency line for every UK water company.
+- **Food:** a 7-day hot-food menu cooked on a camping stove, with a shopping list, gas cartridge count, calories and protein worked out for your household.
+- **Heat, medical, hygiene, power, documents and contacts:** checklists that work out quantities for your household and how many days you choose.
+- **UK emergency numbers:** 999 and 112, 111, power cut 105 (Northern Ireland 03457 643 643), gas 0800 111 999 (Northern Ireland 0800 002 001), and Floodline.
+
+## How to use it
+
+1. Download `Global_Threat_Desk_UK_Emergency_PREP_v3.26.5.html` with the link at the top of this page.
+2. Open it in your browser (Chrome, Firefox, Safari or Edge). No installation and no account are needed.
+   On a phone, if it opens as a page of code, it has opened in a text viewer: use the **Open it in your browser now** link above instead.
+3. Keep a copy on your phone, on a USB stick, and print the survival pack.
+
+## Android app
+
+The APK holds the same v3.26.5 page as the HTML file, with its own home-screen icon. Plans and checklists work without a signal.
+
+- **Install:** download the APK, open it and allow your browser to install apps when Android asks. It is not on the Play Store, so Android will warn you first. Use the HTML version if you would rather not.
+- **Permissions:** internet and network status for the live sections. Approximate location is asked for only if you press "Use my location" for the forecast, and you can refuse.
+- **Your data:** stays in the app and is left out of Android's cloud backup. Uninstalling the app deletes it, so export a backup from My desk first.
+- The app and the browser version keep separate data. Use Export backup and Import backup to move your plan between them.
+
+## Privacy
+
+There are no adverts, no tracking and no account. Your plan, kit list and saved reports stay in your own browser; use the export button to back them up.
+
+The live sections read public feeds from your browser: official sources (Met Office, Environment Agency, Natural Resources Wales, SEPA, UKHSA, GOV.UK, Elexon, CISA, NCSC, USGS, GDACS, NASA), news publishers and their Bluesky accounts, and, for sites a browser cannot read directly, public relay services. Those services see an ordinary web request from your connection. A forecast place you type is cut to a town or the first half of a postcode and is kept only on your device. Until you choose a place, the forecast shows Cardiff as an example. You can switch relays or any source off in Live wire settings, and the offline tools keep working without them.
+
+## What's new in v3.26
+
+- **Six fronts to follow** now picks itself from the live feeds and official UK warnings. Each card says why it was chosen, and you can follow a story or mark it read.
+- **Outage simulator:** set a length from 6 hours to 7 days for a power cut, water loss, communications outage or supply problem, and see how far your own stored water and kit would go.
+- **Regional radar and personal watch list:** see reports by region, and track the words that matter to you.
+- **Desk log:** private notes kept on your device. They are left out of backups and saved copies unless you choose to include them.
+- **What changed since your last visit** shows new warnings and stories.
+- Seven new dossiers, including the attack on the UK energy sector attributed to Russia's FSB, NemesIIS, and the APEXX airline payment breach.
+- Business headlines such as "strikes a deal" no longer show as attacks on infrastructure.
+- The food safety link now goes to the current GOV.UK power-cut guidance.
+- Every theme prints as dark text on white paper.
+- Undoing an outage start time keeps your ticked checklist, and the water and kit boxes always show the figure being used.
+- A story you follow or mark read keeps its own place, even when a newer story uses the same words.
+
+## What's new in v3.24
+
+- Northern Ireland: choosing Northern Ireland now changes every urgent-care line on screen to your local GP out-of-hours service, including the first-aid card and the gas heater safety rule. NHS 111 does not run there.
+- Choosing your water company updates Contacts on paper straight away.
+- AI headlines from Axios that start with words like "Agentic" or "Artificial intelligence" now reach the AI tab.
+- Headlines that write A.I., U.K. or U.S. with full stops are now recognised, so they are tagged as UK stories or national-scale outages like any other.
+- One damaged summary in the offline news reads properly.
+
+## What's new in v3.23
+
+- The front page shows the latest major incidents only, newest first: no politics, war news, share-price stories or general headlines.
+- Infrastructure stories need a real attack on a power, water, transport or communications system, or an outage at national scale.
+- General news outlets only add infrastructure stories and real cyber incidents. Cyber news comes from the security press, official agencies and Axios.
+- Axios and METR come through properly. METR research and Axios AI reporting appear in the AI tab.
+- New wars and invasions still count; daily war reports do not.
+- Clearer labels: infrastructure attack, infrastructure outage, IT outage, recovery update.
+- UK warnings take the colour of the level in force: yellow, amber or red. Flood alerts show as blue notices.
+- The GB grid frequency graph is back on the UK signals board.
+
+## Check your download is genuine
+
+The SHA-256 fingerprint of v3.26.5 is:
+
+```
+e6876aaa3009d361f152c3aba0ee2a419ae3b1206c2aeb2f138442c04def2a66
+```
+
+- Windows: `certutil -hashfile Global_Threat_Desk_UK_Emergency_PREP_v3.26.5.html SHA256`
+- Mac or Linux: `shasum -a 256 Global_Threat_Desk_UK_Emergency_PREP_v3.26.5.html`
+
+The SHA-256 fingerprint of the Android app is:
+
+```
+21eb82ecae7bb3643a6ceb2d5d053e040dc256908f06f3c264cb10ecfa79fec8
+```
+
+If the result does not match, do not use the file.
+
+## Important
+
+This is guidance for preparing, not a replacement for the emergency services. In danger, ring 999. Live reports are publishers' own reporting, sorted automatically. Phone numbers were checked on 13 November 2026 against each organisation's own website.
+
+Free to use. No adverts, no tracking, no payment.
+
+## Credits
+
+Made by AtomSmasher-design. Built with Claude (Anthropic), ChatGPT (OpenAI) and Gemini 4 Neon (Google). Neon worked on the v3.26 build, its bug checks and the first version of the Android app.
+
+## Licence
+
+MIT. Free to use, copy, adapt and share, including versions for other countries. Keep the licence notice in your copy. See [LICENSE](LICENSE). It covers both the HTML file and the Android app.
+
+Some parts belong to other people and keep their own terms:
+
+- **Fonts:** Archivo, Public Sans and JetBrains Mono are used under the SIL Open Font License 1.1. Their copyright notices and the full licence are at the end of the HTML file. Keep them there in any copy you make.
+- **News, warnings and forecasts:** headlines, summaries, official warnings and weather data belong to the publishers and agencies they came from. The MIT licence does not cover them.
+- **Names:** an adapted version should use its own name and Android app ID, so nobody mistakes it for this one.
