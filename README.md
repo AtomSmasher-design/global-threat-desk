@@ -2,11 +2,11 @@
 
 A free, single-file emergency and major-incident desk for the UK. One HTML file of about 1.4 MB. Open it in any browser. The plans and checklists work with or without a signal; the live sections update while you are online.
 
-**[Open it in your browser now](https://atomsmasher-design.github.io/global-threat-desk/Global_Threat_Desk_UK_Emergency_PREP_v3.26.5.html)**: works on phones, nothing to install.
+**[Open it in your browser now](https://atomsmasher-design.github.io/global-threat-desk/Global_Threat_Desk_UK_Emergency_PREP_v3.26.6.html)**: works on phones, nothing to install.
 
-**[Download v3.26.5](https://github.com/AtomSmasher-design/global-threat-desk/raw/main/Global_Threat_Desk_UK_Emergency_PREP_v3.26.5.html)** (1.4 MB, SHA-256 below)
+**[Download v3.26.6](https://github.com/AtomSmasher-design/global-threat-desk/raw/main/Global_Threat_Desk_UK_Emergency_PREP_v3.26.6.html)** (1.4 MB, SHA-256 below)
 
-**[Android app v3.26.5](https://github.com/AtomSmasher-design/global-threat-desk/raw/main/Global_Threat_Desk_UK_Emergency_PREP_v3.26.5.apk)** (0.6 MB, Android 8 or later, see below)
+**[Android app v3.26.6](https://github.com/AtomSmasher-design/global-threat-desk/raw/main/Global_Threat_Desk_UK_Emergency_PREP_v3.26.6.apk)** (0.6 MB, Android 8 or later, see below)
 
 ## What it covers
 
@@ -20,14 +20,14 @@ A free, single-file emergency and major-incident desk for the UK. One HTML file 
 
 ## How to use it
 
-1. Download `Global_Threat_Desk_UK_Emergency_PREP_v3.26.5.html` with the link at the top of this page.
+1. Download `Global_Threat_Desk_UK_Emergency_PREP_v3.26.6.html` with the link at the top of this page.
 2. Open it in your browser (Chrome, Firefox, Safari or Edge). No installation and no account are needed.
    On a phone, if it opens as a page of code, it has opened in a text viewer: use the **Open it in your browser now** link above instead.
 3. Keep a copy on your phone, on a USB stick, and print the survival pack.
 
 ## Android app
 
-The APK holds the same v3.26.5 page as the HTML file, with its own home-screen icon. Plans and checklists work without a signal.
+The APK holds the same v3.26.6 page as the HTML file, with its own home-screen icon. Plans and checklists work without a signal.
 
 - **Install:** download the APK, open it and allow your browser to install apps when Android asks. It is not on the Play Store, so Android will warn you first. Use the HTML version if you would rather not.
 - **Permissions:** internet and network status for the live sections. Approximate location is asked for only if you press "Use my location" for the forecast, and you can refuse.
@@ -39,6 +39,14 @@ The APK holds the same v3.26.5 page as the HTML file, with its own home-screen i
 There are no adverts, no tracking and no account. Your plan, kit list and saved reports stay in your own browser; use the export button to back them up.
 
 The live sections read public feeds from your browser: official sources (Met Office, Environment Agency, Natural Resources Wales, SEPA, UKHSA, GOV.UK, Elexon, CISA, NCSC, USGS, GDACS, NASA), news publishers and their Bluesky accounts, and, for sites a browser cannot read directly, public relay services. Those services see an ordinary web request from your connection. A forecast place you type is cut to a town or the first half of a postcode and is kept only on your device. Until you choose a place, the forecast shows Cardiff as an example. You can switch relays or any source off in Live wire settings, and the offline tools keep working without them.
+
+## What's new in v3.26.6
+
+- The UK warnings now have a second, independent route. If the main relay is down, Met Office warnings, GOV.UK emergency alerts and the Welsh and Scottish flood pages are fetched through a backup reader (r.jina.ai). The desk asks it for a live copy and refuses anything old or from the wrong page.
+- A relay that now needs a paid key has been removed. If you set your own relay list, it is left as it was.
+- Grid operator notices with no set type now read "General notice" instead of "OTHER".
+- Stories that name no place now say "Location not stated" instead of showing a region.
+- Six source links that had moved or been taken down now point to the new page or an archived copy.
 
 ## What's new in v3.26
 
@@ -75,19 +83,19 @@ The live sections read public feeds from your browser: official sources (Met Off
 
 ## Check your download is genuine
 
-The SHA-256 fingerprint of v3.26.5 is:
+The SHA-256 fingerprint of v3.26.6 is:
 
 ```
-e6876aaa3009d361f152c3aba0ee2a419ae3b1206c2aeb2f138442c04def2a66
+165ed128b9d6b58b3640481cce6e1371b83be16b633e0e4761029f9085bcd3f2
 ```
 
-- Windows: `certutil -hashfile Global_Threat_Desk_UK_Emergency_PREP_v3.26.5.html SHA256`
-- Mac or Linux: `shasum -a 256 Global_Threat_Desk_UK_Emergency_PREP_v3.26.5.html`
+- Windows: `certutil -hashfile Global_Threat_Desk_UK_Emergency_PREP_v3.26.6.html SHA256`
+- Mac or Linux: `shasum -a 256 Global_Threat_Desk_UK_Emergency_PREP_v3.26.6.html`
 
 The SHA-256 fingerprint of the Android app is:
 
 ```
-21eb82ecae7bb3643a6ceb2d5d053e040dc256908f06f3c264cb10ecfa79fec8
+1e55c4a9195d2566223637bd496a08b8dbf85e47c999076a32a27dd0b23f10c6
 ```
 
 If the result does not match, do not use the file.
