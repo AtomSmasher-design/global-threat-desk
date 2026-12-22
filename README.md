@@ -1,17 +1,18 @@
 # Global Threat Desk: UK emergency preparedness and live warnings
 
-A free, single-file emergency and major-incident desk for the UK. One HTML file of about 1.4 MB. Open it in any browser. The plans and checklists work with or without a signal; the live sections update while you are online.
+A free, single-file emergency and major-incident desk for the UK. One HTML file of about 1.5 MB. Open it in any browser. The plans and checklists work with or without a signal; the live sections update while you are online.
 
-**[Open it in your browser now](https://atomsmasher-design.github.io/global-threat-desk/Global_Threat_Desk_UK_Emergency_PREP_v3.26.6.html)**: works on phones, nothing to install.
+**[Open it in your browser now](https://atomsmasher-design.github.io/global-threat-desk/Global_Threat_Desk_UK_Emergency_PREP_v3.27.html)**: works on phones, nothing to install.
 
-**[Download v3.26.6](https://github.com/AtomSmasher-design/global-threat-desk/raw/main/Global_Threat_Desk_UK_Emergency_PREP_v3.26.6.html)** (1.4 MB, SHA-256 below)
+**[Download v3.27](https://github.com/AtomSmasher-design/global-threat-desk/raw/main/Global_Threat_Desk_UK_Emergency_PREP_v3.27.html)** (1.5 MB, SHA-256 below)
 
-**[Android app v3.26.6](https://github.com/AtomSmasher-design/global-threat-desk/raw/main/Global_Threat_Desk_UK_Emergency_PREP_v3.26.6.apk)** (0.6 MB, Android 8 or later, see below)
+**[Android app v3.27](https://github.com/AtomSmasher-design/global-threat-desk/raw/main/Global_Threat_Desk_UK_Emergency_PREP_v3.27.apk)** (0.6 MB, Android 8 or later, see below)
 
 ## What it covers
 
-- **Major incidents:** cyber attacks, attacks on and failures of infrastructure (power, water, transport, undersea cables), big IT outages (Microsoft, AWS, Google, Cloudflare) and major earthquakes and disasters. The front page lists major incidents only; the live wire keeps to the same subjects, with no politics, sport or general news. 55 dated dossiers with evidence grades sit alongside it.
-- **UK warnings in one place:** Met Office weather warnings for every hazard (wind, rain, thunder, snow and ice, fog, heat), UKHSA cold- and heat-health alerts for England, flood warnings for England, Wales and Scotland, GOV.UK emergency alerts, the GB electricity grid, and a 48-hour forecast for your area. It says plainly when nothing is in force.
+- **Major incidents:** cyber attacks, attacks on and failures of infrastructure (power, water, transport, undersea cables), big IT outages (Microsoft, AWS, Google, Cloudflare) and major earthquakes and disasters. The front page lists major incidents only; the live wire keeps to the same subjects, with no politics, sport or general news. 56 dated dossiers with evidence grades sit alongside it.
+- **UK warnings in one place:** Met Office weather warnings for every hazard (wind, rain, thunder, snow and ice, fog, heat), UKHSA cold- and heat-health alerts for England, a cold spell check for Wales, Scotland and Northern Ireland, flood warnings for England, Wales and Scotland, GOV.UK emergency alerts, the GB electricity grid, and a 48-hour forecast for your area. It says plainly when nothing is in force.
+- **Live power cut map:** power cuts reported across the UK right now, by area, with how many homes are off and when power is expected back. Check a postcode without it leaving your device. Covers five of the seven UK electricity networks; the other two do not share live cuts openly, so their areas are greyed out and linked.
 - **Blackout plan:** what to do in the first hour, the first day and the first three days, with a printable plan.
 - **Water:** how much to store for your household, plus frozen and burst pipes and the 24-hour emergency line for every UK water company.
 - **Food:** a 7-day hot-food menu cooked on a camping stove, with a shopping list, gas cartridge count, calories and protein worked out for your household.
@@ -20,14 +21,14 @@ A free, single-file emergency and major-incident desk for the UK. One HTML file 
 
 ## How to use it
 
-1. Download `Global_Threat_Desk_UK_Emergency_PREP_v3.26.6.html` with the link at the top of this page.
+1. Download `Global_Threat_Desk_UK_Emergency_PREP_v3.27.html` with the link at the top of this page.
 2. Open it in your browser (Chrome, Firefox, Safari or Edge). No installation and no account are needed.
    On a phone, if it opens as a page of code, it has opened in a text viewer: use the **Open it in your browser now** link above instead.
 3. Keep a copy on your phone, on a USB stick, and print the survival pack.
 
 ## Android app
 
-The APK holds the same v3.26.6 page as the HTML file, with its own home-screen icon. Plans and checklists work without a signal.
+The APK holds the same v3.27 page as the HTML file, with its own home-screen icon. Plans and checklists work without a signal.
 
 - **Install:** download the APK, open it and allow your browser to install apps when Android asks. It is not on the Play Store, so Android will warn you first. Use the HTML version if you would rather not.
 - **Permissions:** internet and network status for the live sections. Approximate location is asked for only if you press "Use my location" for the forecast, and you can refuse.
@@ -38,7 +39,26 @@ The APK holds the same v3.26.6 page as the HTML file, with its own home-screen i
 
 There are no adverts, no tracking and no account. Your plan, kit list and saved reports stay in your own browser; use the export button to back them up.
 
-The live sections read public feeds from your browser: official sources (Met Office, Environment Agency, Natural Resources Wales, SEPA, UKHSA, GOV.UK, Elexon, CISA, NCSC, USGS, GDACS, NASA), news publishers and their Bluesky accounts, and, for sites a browser cannot read directly, public relay services. Those services see an ordinary web request from your connection. A forecast place you type is cut to a town or the first half of a postcode and is kept only on your device. Until you choose a place, the forecast shows Cardiff as an example. You can switch relays or any source off in Live wire settings, and the offline tools keep working without them.
+The live sections read public feeds from your browser: official sources (Met Office, Environment Agency, Natural Resources Wales, SEPA, UKHSA, GOV.UK, Elexon, the electricity network companies, CISA, NCSC, USGS, GDACS, NASA), Open-Meteo for forecasts, news publishers and their Bluesky accounts, and, for sites a browser cannot read directly, public relay services. Those services see an ordinary web request from your connection. A postcode you check on the power cut map is looked up on your device and never sent. A forecast place you type is cut to a town or the first half of a postcode and is kept only on your device. Until you choose a place, the forecast shows Cardiff as an example. You can switch relays or any source off in Live wire settings, and the offline tools keep working without them.
+
+## What's new in v3.27
+
+**New**
+
+- **Live power cut map** in the Blackout tab, with a one-line summary on the Brief. See cuts across the UK by area, how many homes are off and when power is expected back. Type a postcode to see whether a cut is reported there, or how far away the nearest one is. The lookup happens on your device.
+- **Cold spells across the whole UK.** Official cold-health alerts cover England only, so the desk also checks the forecast at 21 towns and cities in Wales, Scotland and Northern Ireland, and tells you when two or more days are set to average 2 °C or colder. That is the measure the Cold Weather Plan for England used. It is a forecast, not an official warning, and is labelled that way.
+- **See what was checked.** The UK board lists the weather and health alerts that were checked and are not in force, and when the UK Health Security Agency last changed its alerts.
+- The blackout timeline now covers the end of the old copper phone network on 31 January 2027, after which most home phones stop working when the broadband router loses power.
+- New dossier on the 17 December cyberattack on Poland's Orlen. The US water dossier now includes the Turntag malware and the full scale published in December.
+
+**Fixed and made safer**
+
+- The desk is stricter about replies that only look like an all-clear. Old copies, changed formats and missing dates are refused and shown as not checked, never as "none".
+- If you go offline, the power cut map keeps the last known cuts on screen with their time, and does not say "none" until it has checked again.
+- A thunderstorm warning no longer marks the Wind box as well.
+- "Today", "Tomorrow" and "Yesterday" are right on the weekends the clocks change, and the outage clock always uses UK time, whatever the device is set to.
+- An earthquake reported by both USGS and GDACS is shown once, and routine grid price notices are explained in plain words.
+- Android app: the save, print and copy functions now answer only to the desk's own page.
 
 ## What's new in v3.26.6
 
@@ -83,19 +103,19 @@ The live sections read public feeds from your browser: official sources (Met Off
 
 ## Check your download is genuine
 
-The SHA-256 fingerprint of v3.26.6 is:
+The SHA-256 fingerprint of v3.27 is:
 
 ```
-165ed128b9d6b58b3640481cce6e1371b83be16b633e0e4761029f9085bcd3f2
+66a8a27ee9620cbd36e88163cf878bc4412af8c871378fce96a891a17c3f3723
 ```
 
-- Windows: `certutil -hashfile Global_Threat_Desk_UK_Emergency_PREP_v3.26.6.html SHA256`
-- Mac or Linux: `shasum -a 256 Global_Threat_Desk_UK_Emergency_PREP_v3.26.6.html`
+- Windows: `certutil -hashfile Global_Threat_Desk_UK_Emergency_PREP_v3.27.html SHA256`
+- Mac or Linux: `shasum -a 256 Global_Threat_Desk_UK_Emergency_PREP_v3.27.html`
 
 The SHA-256 fingerprint of the Android app is:
 
 ```
-1e55c4a9195d2566223637bd496a08b8dbf85e47c999076a32a27dd0b23f10c6
+60810ff11516d6ac51d1bb2821d8f96f8633944c7674983818e8330697ab1289
 ```
 
 If the result does not match, do not use the file.
@@ -108,7 +128,7 @@ Free to use. No adverts, no tracking, no payment.
 
 ## Credits
 
-Made by AtomSmasher-design. Built with Claude (Anthropic), ChatGPT (OpenAI) and Gemini 4 Neon (Google). Neon worked on the v3.26 build, its bug checks and the first version of the Android app.
+Made by AtomSmasher-design. Built with Claude (Anthropic), ChatGPT (OpenAI) and Gemini 4 Neon (Google). Neon worked on the v3.26 build, its bug checks and the first version of the Android app, and ran the full bug sweep of v3.27 before release.
 
 ## Licence
 
@@ -117,5 +137,6 @@ MIT. Free to use, copy, adapt and share, including versions for other countries.
 Some parts belong to other people and keep their own terms:
 
 - **Fonts:** Archivo, Public Sans and JetBrains Mono are used under the SIL Open Font License 1.1. Their copyright notices and the full licence are at the end of the HTML file. Keep them there in any copy you make.
-- **News, warnings and forecasts:** headlines, summaries, official warnings and weather data belong to the publishers and agencies they came from. The MIT licence does not cover them.
+- **News, warnings, power cuts and forecasts:** headlines, summaries, official warnings, live power cut data and weather data belong to the publishers, agencies and network companies they came from. The MIT licence does not cover them.
+- **Map and postcode data:** network areas are supported by National Energy SO Open Data. Northern Ireland, Ireland and Isle of Man outlines are from Natural Earth. Postcode positions contain OS data © Crown copyright and database right 2026, Royal Mail data © Royal Mail copyright and database right 2026, and National Statistics data © Crown copyright and database right 2026. The full credits are under the map. Keep them in any copy you make.
 - **Names:** an adapted version should use its own name and Android app ID, so nobody mistakes it for this one.
