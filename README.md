@@ -2,17 +2,17 @@
 
 A free, single-file emergency and major-incident desk for the UK. One HTML file of about 1.5 MB. Open it in any browser. The plans and checklists work with or without a signal; the live sections update while you are online.
 
-**[Open it in your browser now](https://atomsmasher-design.github.io/global-threat-desk/Global_Threat_Desk_UK_Emergency_PREP_v3.27.1.html)**: works on phones, nothing to install.
+**[Open it in your browser now](https://atomsmasher-design.github.io/global-threat-desk/Global_Threat_Desk_UK_Emergency_PREP_v3.27.3.html)**: works on phones, nothing to install.
 
-**[Download v3.27.1](https://github.com/AtomSmasher-design/global-threat-desk/raw/main/Global_Threat_Desk_UK_Emergency_PREP_v3.27.1.html)** (1.5 MB, SHA-256 below)
+**[Download v3.27.3](https://github.com/AtomSmasher-design/global-threat-desk/raw/main/Global_Threat_Desk_UK_Emergency_PREP_v3.27.3.html)** (1.5 MB, SHA-256 below)
 
-**[Android app v3.27.1](https://github.com/AtomSmasher-design/global-threat-desk/raw/main/Global_Threat_Desk_UK_Emergency_PREP_v3.27.1.apk)** (0.6 MB, Android 8 or later, see below)
+**[Android app v3.27.3](https://github.com/AtomSmasher-design/global-threat-desk/raw/main/Global_Threat_Desk_UK_Emergency_PREP_v3.27.3.apk)** (0.6 MB, Android 8 or later, see below)
 
 ## What it covers
 
 - **Major incidents:** cyber attacks, attacks on and failures of infrastructure (power, water, transport, undersea cables), big IT outages (Microsoft, AWS, Google, Cloudflare) and major earthquakes and disasters. The front page lists major incidents only; the live wire keeps to the same subjects, with no politics, sport or general news. 56 dated dossiers with evidence grades sit alongside it.
 - **UK warnings in one place:** Met Office weather warnings for every hazard (wind, rain, thunder, snow and ice, fog, heat), UKHSA cold- and heat-health alerts for England, a cold spell check for Wales, Scotland and Northern Ireland, flood warnings for England, Wales and Scotland, GOV.UK emergency alerts, the GB electricity grid, and a 48-hour forecast for your area. It says plainly when nothing is in force.
-- **Live power cut map:** power cuts reported across the UK right now, by area, with how many homes are off and when power is expected back. Check a postcode without it leaving your device. Covers five of the seven UK electricity networks; the other two do not share live cuts openly, so their areas are greyed out and linked.
+- **Live power cut map:** power cuts reported across the UK right now, by area, with how many homes are off and when power is expected back. Check a postcode without it leaving your device. Covers six of the seven UK electricity networks. Electricity North West shares its live list with registered users only, so its area is greyed out and linked.
 - **Blackout plan:** what to do in the first hour, the first day and the first three days, with a printable plan.
 - **Water:** how much to store for your household, plus frozen and burst pipes and the 24-hour emergency line for every UK water company.
 - **Food:** a 7-day hot-food menu cooked on a camping stove, with a shopping list, gas cartridge count, calories and protein worked out for your household.
@@ -21,14 +21,14 @@ A free, single-file emergency and major-incident desk for the UK. One HTML file 
 
 ## How to use it
 
-1. Download `Global_Threat_Desk_UK_Emergency_PREP_v3.27.1.html` with the link at the top of this page.
+1. Download `Global_Threat_Desk_UK_Emergency_PREP_v3.27.3.html` with the link at the top of this page.
 2. Open it in your browser (Chrome, Firefox, Safari or Edge). No installation and no account are needed.
    On a phone, if it opens as a page of code, it has opened in a text viewer: use the **Open it in your browser now** link above instead.
 3. Keep a copy on your phone, on a USB stick, and print the survival pack.
 
 ## Android app
 
-The APK holds the same v3.27.1 page as the HTML file, with its own home-screen icon. Plans and checklists work without a signal.
+The APK holds the same v3.27.3 page as the HTML file, with its own home-screen icon. Plans and checklists work without a signal.
 
 - **Install:** download the APK, open it and allow your browser to install apps when Android asks. It is not on the Play Store, so Android will warn you first. Use the HTML version if you would rather not.
 - **Permissions:** internet and network status for the live sections. Approximate location is asked for only if you press "Use my location" for the forecast, and you can refuse.
@@ -39,7 +39,23 @@ The APK holds the same v3.27.1 page as the HTML file, with its own home-screen i
 
 There are no adverts, no tracking and no account. Your plan, kit list and saved reports stay in your own browser; use the export button to back them up.
 
-The live sections read public feeds from your browser: official sources (Met Office, Environment Agency, Natural Resources Wales, SEPA, UKHSA, GOV.UK, Elexon, the electricity network companies, CISA, NCSC, USGS, GDACS, NASA), Open-Meteo for forecasts, news publishers and their Bluesky accounts, and, for sites a browser cannot read directly, public relay services. Those services see an ordinary web request from your connection. A postcode you check on the power cut map is looked up on your device and never sent. A forecast place you type is cut to a town or the first half of a postcode and is kept only on your device. Until you choose a place, the forecast shows Cardiff as an example. You can switch relays or any source off in Live wire settings, and the offline tools keep working without them.
+The live sections read public feeds from your browser: official sources (Met Office, Environment Agency, Natural Resources Wales, SEPA, UKHSA, GOV.UK, Elexon, the electricity network companies, CISA, NCSC, USGS, GDACS, NASA), Open-Meteo for forecasts, news publishers and their Bluesky accounts, a public file on GitHub for SP Energy Networks, and, for sites a browser cannot read directly, public relay services. Those services see an ordinary web request from your connection. A postcode you check on the power cut map is looked up on your device and never sent. A forecast place you type is cut to a town or the first half of a postcode and is kept only on your device. Until you choose a place, the forecast shows Cardiff as an example. You can switch relays or any source off in Live wire settings, and the offline tools keep working without them.
+
+## What's new in v3.27.3
+
+**More of the UK**
+
+- **North Wales, Merseyside, Cheshire, and central and southern Scotland are now on the power cut map.** That makes six of the seven UK networks, and all of Wales. SP Energy Networks leaves out cuts affecting fewer than 5 customers, and the desk says so.
+- **South Wales, the Midlands and the South West have more ways in.** They relied on one relay, and failing news feeds could put it on hold. Official checks no longer obey that hold, and there is a last-resort route that needs no relay. The same fix covers the Met Office, GOV.UK alerts and flood pages.
+
+**"No power cuts" now needs proof**
+
+- Every network's list must show when it was made. Lists that are old, undated, dated in the future, empty or incomplete show as not reached. The limit is 30 minutes, or 45 for SP Energy Networks and the last-resort route. An all-clear is withdrawn if its list goes out of date while you are looking at it. SSEN's empty list is the one exception, because its reply carries its own time.
+- A cut listed without a postcode is no longer missed. The desk says it cannot be certain, and why.
+- In a very large power cut, every postcode counts. Before, only the first 600 in each cut were kept.
+- The postcode check now mentions planned work.
+- A security page or error message sent in place of data now counts as a refusal, so the backup route is used.
+- Northern Powergrid is judged by when its list was loaded, not by its newest fault, so a quiet night should not make it look out of date.
 
 ## What's new in v3.27.1
 
@@ -109,19 +125,19 @@ The live sections read public feeds from your browser: official sources (Met Off
 
 ## Check your download is genuine
 
-The SHA-256 fingerprint of v3.27.1 is:
+The SHA-256 fingerprint of v3.27.3 is:
 
 ```
-825b6e96fa4f3a5099117de05db4e5daf79a533e656f61a431fb365a05b07fa7
+1e791c6a327e1fd3f3f46a575016d62eb87cf5029a5a88f4e02810749ca40534
 ```
 
-- Windows: `certutil -hashfile Global_Threat_Desk_UK_Emergency_PREP_v3.27.1.html SHA256`
-- Mac or Linux: `shasum -a 256 Global_Threat_Desk_UK_Emergency_PREP_v3.27.1.html`
+- Windows: `certutil -hashfile Global_Threat_Desk_UK_Emergency_PREP_v3.27.3.html SHA256`
+- Mac or Linux: `shasum -a 256 Global_Threat_Desk_UK_Emergency_PREP_v3.27.3.html`
 
 The SHA-256 fingerprint of the Android app is:
 
 ```
-9a6675cf79fb54d89e55788a209117372f2df030c9bb1ba491a7f7720271c7d3
+60f6be0769bb6772c366fa99da666d64c7a29b10da706b77fbd22e2fa800f0e5
 ```
 
 If the result does not match, do not use the file.
@@ -134,7 +150,29 @@ Free to use. No adverts, no tracking, no payment.
 
 ## Credits
 
-Made by AtomSmasher-design. Built with Claude (Anthropic), ChatGPT (OpenAI) and Gemini 4 Neon (Google). Neon worked on the v3.26 build, its bug checks and the first version of the Android app, and ran the full bug sweep of v3.27 before release.
+Made by AtomSmasher-design, and given away free. Built with Claude (Anthropic), ChatGPT (OpenAI) and Gemini 4 Neon (Google). Neon worked on the v3.26 build, its bug checks and the first version of the Android app, and ran the full bug sweep of v3.27 before release. Neon and ChatGPT both found faults in v3.27.1 and v3.27.2 that are fixed in v3.27.3.
+
+Thank you to the people and organisations whose open data makes this possible:
+
+**Power cuts**
+
+- [UK Power Networks, Live Faults](https://ukpowernetworks.opendatasoft.com/explore/dataset/ukpn-live-faults/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- [SSEN Distribution, Real Time Outage Dataset](https://data-api.ssen.co.uk/dataset/realtime_outage_dataset), CC BY 4.0
+- [SP Energy Networks, National Energy Outage Data](https://spenergynetworks.opendatasoft.com/explore/dataset/national-energy-outage-data/), CC BY 4.0. SP Energy Networks accepts no liability for its accuracy.
+- [Supported by NGED Open Data](https://connecteddata.nationalgrid.co.uk/dataset/live-power-cuts) (National Grid Electricity Distribution)
+- [Supported by Northern Powergrid Open Data](https://northernpowergrid.opendatasoft.com/explore/dataset/live-power-cuts-data/)
+- [NIE Networks Powercheck](https://powercheck.nienetworks.co.uk/)
+- [UK Power Cuts map](https://github.com/egonspengler24/uk-dno-outage-map) by egonspengler24, whose public files carry the SP Energy Networks list and are a last resort for National Grid, SSEN and Northern Powergrid
+
+The desk regroups these lists by area and postcode. The networks have not endorsed it.
+
+**Warnings, grid and weather**
+
+- Met Office, UK Health Security Agency, GOV.UK Emergency Alerts, Environment Agency (real-time data API, Beta), Natural Resources Wales and SEPA
+- Elexon for the GB electricity grid, and [Open-Meteo.com](https://open-meteo.com/) for forecasts
+- CISA, NCSC, USGS, GDACS and NASA for cyber advisories, earthquakes and disasters
+
+**News** comes from each publisher's own feed or Bluesky account and links back to the publisher. **Map and postcode data** is credited under Licence below.
 
 ## Licence
 
