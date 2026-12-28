@@ -2,11 +2,11 @@
 
 A free, single-file emergency and major-incident desk for the UK. One HTML file of about 1.5 MB. Open it in any browser. The plans and checklists work with or without a signal; the live sections update while you are online.
 
-**[Open it in your browser now](https://atomsmasher-design.github.io/global-threat-desk/Global_Threat_Desk_UK_Emergency_PREP_v3.27.html)**: works on phones, nothing to install.
+**[Open it in your browser now](https://atomsmasher-design.github.io/global-threat-desk/Global_Threat_Desk_UK_Emergency_PREP_v3.27.1.html)**: works on phones, nothing to install.
 
-**[Download v3.27](https://github.com/AtomSmasher-design/global-threat-desk/raw/main/Global_Threat_Desk_UK_Emergency_PREP_v3.27.html)** (1.5 MB, SHA-256 below)
+**[Download v3.27.1](https://github.com/AtomSmasher-design/global-threat-desk/raw/main/Global_Threat_Desk_UK_Emergency_PREP_v3.27.1.html)** (1.5 MB, SHA-256 below)
 
-**[Android app v3.27](https://github.com/AtomSmasher-design/global-threat-desk/raw/main/Global_Threat_Desk_UK_Emergency_PREP_v3.27.apk)** (0.6 MB, Android 8 or later, see below)
+**[Android app v3.27.1](https://github.com/AtomSmasher-design/global-threat-desk/raw/main/Global_Threat_Desk_UK_Emergency_PREP_v3.27.1.apk)** (0.6 MB, Android 8 or later, see below)
 
 ## What it covers
 
@@ -21,14 +21,14 @@ A free, single-file emergency and major-incident desk for the UK. One HTML file 
 
 ## How to use it
 
-1. Download `Global_Threat_Desk_UK_Emergency_PREP_v3.27.html` with the link at the top of this page.
+1. Download `Global_Threat_Desk_UK_Emergency_PREP_v3.27.1.html` with the link at the top of this page.
 2. Open it in your browser (Chrome, Firefox, Safari or Edge). No installation and no account are needed.
    On a phone, if it opens as a page of code, it has opened in a text viewer: use the **Open it in your browser now** link above instead.
 3. Keep a copy on your phone, on a USB stick, and print the survival pack.
 
 ## Android app
 
-The APK holds the same v3.27 page as the HTML file, with its own home-screen icon. Plans and checklists work without a signal.
+The APK holds the same v3.27.1 page as the HTML file, with its own home-screen icon. Plans and checklists work without a signal.
 
 - **Install:** download the APK, open it and allow your browser to install apps when Android asks. It is not on the Play Store, so Android will warn you first. Use the HTML version if you would rather not.
 - **Permissions:** internet and network status for the live sections. Approximate location is asked for only if you press "Use my location" for the forecast, and you can refuse.
@@ -40,6 +40,12 @@ The APK holds the same v3.27 page as the HTML file, with its own home-screen ico
 There are no adverts, no tracking and no account. Your plan, kit list and saved reports stay in your own browser; use the export button to back them up.
 
 The live sections read public feeds from your browser: official sources (Met Office, Environment Agency, Natural Resources Wales, SEPA, UKHSA, GOV.UK, Elexon, the electricity network companies, CISA, NCSC, USGS, GDACS, NASA), Open-Meteo for forecasts, news publishers and their Bluesky accounts, and, for sites a browser cannot read directly, public relay services. Those services see an ordinary web request from your connection. A postcode you check on the power cut map is looked up on your device and never sent. A forecast place you type is cut to a town or the first half of a postcode and is kept only on your device. Until you choose a place, the forecast shows Cardiff as an example. You can switch relays or any source off in Live wire settings, and the offline tools keep working without them.
+
+## What's new in v3.27.1
+
+- **Power cuts for the Midlands, South Wales and the South West are back.** National Grid's live database stopped updating on 25 December. The desk refused the old list and showed those areas as not reached. It now reads National Grid's live file instead whenever the database falls behind.
+- **A backup route for every network on the map.** If Northern Powergrid, UK Power Networks or NIE Networks refuses the request or does not answer, the desk asks for the same public list through a relay.
+- **A second full relay (cors.dev)** for the UK warnings, live wire and power cuts, for when the main one is down. If you set your own relay list, it is left as it was.
 
 ## What's new in v3.27
 
@@ -103,19 +109,19 @@ The live sections read public feeds from your browser: official sources (Met Off
 
 ## Check your download is genuine
 
-The SHA-256 fingerprint of v3.27 is:
+The SHA-256 fingerprint of v3.27.1 is:
 
 ```
-66a8a27ee9620cbd36e88163cf878bc4412af8c871378fce96a891a17c3f3723
+825b6e96fa4f3a5099117de05db4e5daf79a533e656f61a431fb365a05b07fa7
 ```
 
-- Windows: `certutil -hashfile Global_Threat_Desk_UK_Emergency_PREP_v3.27.html SHA256`
-- Mac or Linux: `shasum -a 256 Global_Threat_Desk_UK_Emergency_PREP_v3.27.html`
+- Windows: `certutil -hashfile Global_Threat_Desk_UK_Emergency_PREP_v3.27.1.html SHA256`
+- Mac or Linux: `shasum -a 256 Global_Threat_Desk_UK_Emergency_PREP_v3.27.1.html`
 
 The SHA-256 fingerprint of the Android app is:
 
 ```
-60810ff11516d6ac51d1bb2821d8f96f8633944c7674983818e8330697ab1289
+9a6675cf79fb54d89e55788a209117372f2df030c9bb1ba491a7f7720271c7d3
 ```
 
 If the result does not match, do not use the file.
